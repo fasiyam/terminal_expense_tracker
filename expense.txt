@@ -1,0 +1,9 @@
+Expense : 40.0
+Category : lunch
+Item : chicken
+Expense : 40.0
+Category : dinner
+Item : porota
+Expense : 24.0
+Category : cigarette
+Item : lucky original
